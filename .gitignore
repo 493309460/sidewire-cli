@@ -1,0 +1,4 @@
+.DS_Store
+sidecar-autoconnect
+*.o
+*.dSYM/
